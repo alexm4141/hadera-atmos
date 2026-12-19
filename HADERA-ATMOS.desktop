@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=Application
+Version=1.0
+Name=HADERA / ATMOS
+GenericName=Coastal Weather Dashboard
+Comment=Start the Hadera coastal meteorological command center
+Exec=bash -lc "/root/chat/2026-11-10/session-337b79e3-9553-4fb9-bc8a-c47f3a82d355/start.sh"
+Path=/root/chat/2026-11-10/session-337b79e3-9553-4fb9-bc8a-c47f3a82d355
+Icon=weather-few-clouds
+Terminal=true
+Categories=Utility;Weather;
+StartupNotify=true
